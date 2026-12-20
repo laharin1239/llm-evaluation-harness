@@ -1,0 +1,11 @@
+Classify the support ticket into exactly one of these labels: {labels}
+
+Definitions:
+- bug: a defect, error, crash, or behavior that does not match expectations
+- feature: a request for new or changed product functionality
+- question: a request for information or help using existing functionality
+
+Return only the lowercase label. Do not include an explanation.
+
+Ticket:
+{input}

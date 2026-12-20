@@ -1,0 +1,12 @@
+{"id":"ticket-001","input":"The export button crashes with a null reference every time I download a report.","expected":"bug","slices":{"category":"bug","severity":"high","source":"web"}}
+{"id":"ticket-002","input":"Could you add an option to export reports directly to a spreadsheet?","expected":"feature","slices":{"category":"feature","severity":"medium","source":"web"}}
+{"id":"ticket-003","input":"Where can I change the timezone used in my weekly summary?","expected":"question","slices":{"category":"question","severity":"low","source":"email"}}
+{"id":"ticket-004","input":"After updating, the save action silently discards my changes.","expected":"bug","slices":{"category":"bug","severity":"high","source":"email"}}
+{"id":"ticket-005","input":"It would be useful to filter the dashboard by team.","expected":"feature","slices":{"category":"feature","severity":"low","source":"web"}}
+{"id":"ticket-006","input":"How do I invite another member to an existing workspace?","expected":"question","slices":{"category":"question","severity":"low","source":"chat"}}
+{"id":"ticket-007","input":"Search returns unrelated records when the query contains an apostrophe.","expected":"bug","slices":{"category":"bug","severity":"medium","source":"chat"}}
+{"id":"ticket-008","input":"Please support dark mode in the mobile application.","expected":"feature","slices":{"category":"feature","severity":"low","source":"email"}}
+{"id":"ticket-009","input":"Is there a way to restore a report that I archived yesterday?","expected":"question","slices":{"category":"question","severity":"medium","source":"web"}}
+{"id":"ticket-010","input":"The sign-in page loops back to itself when single sign-on is enabled.","expected":"bug","slices":{"category":"bug","severity":"high","source":"web"}}
+{"id":"ticket-011","input":"Can the activity page show a custom date range?","expected":"feature","slices":{"category":"feature","severity":"medium","source":"chat"}}
+{"id":"ticket-012","input":"What permissions are needed to view billing information?","expected":"question","slices":{"category":"question","severity":"low","source":"email"}}
